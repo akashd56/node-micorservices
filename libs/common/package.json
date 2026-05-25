@@ -1,0 +1,18 @@
+{
+  "name": "@node-ms/common",
+  "type": "module",
+  "version": "1.0.0",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "mongoose": "^9.6.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2"
+  },
+  "scripts": {
+    "build": "tsc"
+  }
+}

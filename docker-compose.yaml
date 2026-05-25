@@ -1,0 +1,25 @@
+services:
+  mongo:
+    image: mongo:8
+    container_name: mongodb-node-ms
+    restart: unless-stopped
+
+    ports:
+      - "27017:27017"
+
+    networks:
+      - net-node-ms
+
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGODB_ROOT_USER}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGODB_ROOT_PASSWORD}
+
+    volumes:
+      - mongodb-data-node-ms:/data/db
+
+volumes:
+  mongodb-data-node-ms:
+
+networks:
+  net-node-ms:
+    driver: bridge

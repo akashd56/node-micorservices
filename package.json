@@ -1,0 +1,14 @@
+{
+  "name": "node-micorservices",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "turbo dev"
+  },
+  "packageManager": "pnpm@10.33.4",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "turbo": "^2.9.14",
+    "typescript": "^6.0.3"
+  }
+}
