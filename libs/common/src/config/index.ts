@@ -1,11 +1,11 @@
 import * as z from "zod";
 
-export const commonEnvSchema = z.object({
+const commonEnvSchema = z.object({
   NODE_ENV: z.enum(["DEVELOPMENT", "TEST", "PRODUCTION"]),
   MONGO_URI: z.url({ error: "MONGO_URI must be valid URI string" }),
 });
 
-export const validateEnv = <T extends z.ZodType>(
+const validateEnv = <T extends z.ZodType>(
   schema: T,
   envObject = process.env,
 ) => {
@@ -22,3 +22,5 @@ export const validateEnv = <T extends z.ZodType>(
 
   return result.data;
 };
+
+export { commonEnvSchema, validateEnv };

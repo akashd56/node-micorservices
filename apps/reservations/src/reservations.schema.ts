@@ -5,6 +5,7 @@ const reservationSchema = new Schema(
     startDate: { type: Date, required: true },
     endDate: { type: Date, required: true },
     userId: { type: Schema.Types.ObjectId, required: true },
+    invoiceId: { type: Schema.Types.ObjectId, required: true },
   },
   {
     timestamps: true,
@@ -12,5 +13,7 @@ const reservationSchema = new Schema(
   },
 );
 
-export type Reservation = InferSchemaType<typeof reservationSchema>;
-export ReservationModel = model('Reservation', reservationSchema)
+type Reservation = InferSchemaType<typeof reservationSchema>;
+const ReservationModel = model("Reservation", reservationSchema);
+
+export { type Reservation, ReservationModel };
