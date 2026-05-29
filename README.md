@@ -4,7 +4,7 @@ A high-performance, type-safe microservices ecosystem built with **Node.js 26+**
 
 ---
 
-## 🏗️ Core Architecture
+## Core Architecture
 
 This repository uses a monorepo structure to decouple business domains into individual microservices, combined with a shared internal library:
 
@@ -19,7 +19,7 @@ node-micorservices/
 
 ---
 
-## ✅ Current Status & Implementations
+## Current Status & Implementations
 
 ### 1. Monorepo & Tooling Foundation
 *   **Turborepo & pnpm Workspaces:** Orchestrates build, caching, and dependency management across all packages.
@@ -43,7 +43,7 @@ node-micorservices/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 *   **Runtime/Language:** Node.js (ESModules) / TypeScript 6+
 *   **Monorepo:** Turborepo, pnpm Workspaces
@@ -54,7 +54,7 @@ node-micorservices/
 
 ---
 
-## 🎓 Currently Learning & Future Roadmap
+## Currently Learning & Future Roadmap
 
 *   **gRPC & GraphQL:** Exploring high-performance inter-service communication via **gRPC** and building type-safe, flexible client-facing APIs with **Apollo Server** as complementary API layers.
 *   **RabbitMQ & Redis:** Implementing async message queues for service decoupling with **RabbitMQ**, alongside pub/sub patterns and advanced caching strategies in **Redis**.
