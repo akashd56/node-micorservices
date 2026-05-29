@@ -1,7 +1,7 @@
-import type { Request, Response, NextFunction } from "express";
 import z from "zod";
+import type { Request, Response, NextFunction } from "express";
 
-const validateCreateReservation =
+const validate =
   (schema: z.ZodObject) =>
   async (req: Request, _res: Response, next: NextFunction) => {
     const result = await schema.safeParseAsync(req.body);
@@ -12,7 +12,7 @@ const validateCreateReservation =
 
     req.body = result.data;
 
-    next();
+    return next();
   };
 
-export { validateCreateReservation };
+export { validate };

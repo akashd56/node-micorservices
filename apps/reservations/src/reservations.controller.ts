@@ -1,8 +1,8 @@
 import { ReservationModel } from "./reservations.schema.js";
 import type { Request, Response } from "express";
 
-import { HttpStatus } from "./reservations.constants.js";
-import { NotFoundError } from "./reservations.error.js";
+import { HttpStatus } from "@node-ms/common";
+import { NotFoundError } from "../../../libs/common/src/utils/errors.js";
 
 const createReservation = async (req: Request, res: Response) => {
   const { startDate, endDate, userId, invoiceId } = req.body;

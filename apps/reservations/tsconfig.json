@@ -4,5 +4,9 @@
     "rootDir": "./src",
     "outDir": "./dist",
   },
-  "include": ["src"],
+  "include": [
+    "src",
+    "../../libs/common/src/utils/errors.ts",
+    "../../libs/common/src/utils/reservations.constants.ts",
+  ],
 }
